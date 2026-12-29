@@ -1,65 +1,39 @@
 <div align="center">
 
 # Rakshan Chintala
-### Full Stack Developer · Java · Spring Boot · React
+### Full Stack Engineer · React Native · Kotlin · Spring Boot · AWS · AI
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/rakshan-chintala-08965521a/)
-[![Portfolio](https://img.shields.io/badge/Portfolio-000000?style=flat-square&logo=vercel&logoColor=white)](https://rakshan-3-d-portfolio.vercel.app/)
+[![Portfolio](https://img.shields.io/badge/Portfolio-000000?style=flat-square&logo=vercel&logoColor=white)](https://rakshanportfolio.vercel.app/)
 [![LeetCode](https://img.shields.io/badge/LeetCode-FFA116?style=flat-square&logo=leetcode&logoColor=black)](https://www.leetcode.com/rakshanch0004)
 [![Gmail](https://img.shields.io/badge/Gmail-EA4335?style=flat-square&logo=gmail&logoColor=white)](mailto:rakshanch0004@gmail.com)
 
 </div>
 
----
+I design, build and ship web and mobile products end to end, from the database and API to the app on your phone. Right now I'm building **LoopGoer** and **Stillbeing**, and working on **LawSafe** and **Dafter** at PunkRaven.
 
-## About Me
+## What I've built
 
-Full Stack Developer with hands-on experience building end-to-end web applications. Comfortable across the Java backend ecosystem and modern frontend tooling. I care about clean architecture, readable code, and shipping things that actually work.
+| Product | What it does | Built with |
+| --- | --- | --- |
+| [**LoopGoer**](https://loopgoer.com) | Live Chicago transit tracking and trip planning across CTA, Metra and Divvy, on iOS, Android and the web | Spring Boot, React Native (Expo), PostgreSQL |
+| **LawSafe** | Legal guidance for India, in the user's own language | FastAPI, Next.js, Expo |
+| [**Dafter**](https://github.com/punk-raven/dafter) | Open source toolkit for realtime voice and video AI | Go, Python, LiveKit |
+| **Pluto Rides** | Ride app for iOS and Android, with an admin dashboard | Kotlin Multiplatform, AWS Lambda, PostgreSQL |
 
-- 🔭 Currently building enterprise-grade Java applications and REST APIs  
-- 🌱 Leveling up in Spring Security, cloud deployment, and AI integrations  
-- 💬 Ask me about **Java, Spring Boot, AI, AWS, LLMs, React, REST API design, or database modeling**
+## Tech stack
 
----
-
-## Tech Stack
-
-**Backend**  
-![Java](https://img.shields.io/badge/Java-ED8B00?style=flat-square&logo=openjdk&logoColor=white)
-![Spring Boot](https://img.shields.io/badge/Spring_Boot-6DB33F?style=flat-square&logo=spring-boot&logoColor=white)
-![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
-![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white)
-
-**Frontend**  
-![React](https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
-![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white)
-![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=flat-square&logo=css3&logoColor=white)
-![Bootstrap](https://img.shields.io/badge/Bootstrap-7952B3?style=flat-square&logo=bootstrap&logoColor=white)
-
-**Databases**  
-![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white)
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL-316192?style=flat-square&logo=postgresql&logoColor=white)
-![MongoDB](https://img.shields.io/badge/MongoDB-4EA94B?style=flat-square&logo=mongodb&logoColor=white)
-
-**DevOps & Tools**  
-![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white)
-![AWS](https://img.shields.io/badge/AWS-232F3E?style=flat-square&logo=amazon-aws&logoColor=white)
-![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
-![Postman](https://img.shields.io/badge/Postman-FF6C37?style=flat-square&logo=postman&logoColor=white)
-![Maven](https://img.shields.io/badge/Maven-C71A36?style=flat-square&logo=apache-maven&logoColor=white)
-
----
-
-## GitHub Stats
-
-<div align="center">
-  <img height="165em" src="https://github-readme-stats.vercel.app/api?username=rakshan0004&show_icons=true&theme=tokyonight&include_all_commits=true&count_private=true&hide_border=true"/>
-  <img height="165em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=rakshan0004&layout=compact&theme=tokyonight&langs_count=6&hide_border=true"/>
-</div>
+| Area | Tools |
+| --- | --- |
+| **Mobile** | React Native, Expo, Kotlin Multiplatform |
+| **Backend** | Java, Spring Boot, Python, FastAPI, Go, Node.js |
+| **Web** | TypeScript, React, Next.js |
+| **AI and realtime** | RAG, AI agents, AWS Bedrock, LiveKit |
+| **Data** | PostgreSQL, MySQL, MongoDB, Redis |
+| **Cloud and DevOps** | AWS, Docker, OpenTofu, GitHub Actions |
 
 ---
 
 <div align="center">
-  <em>Open to full-time roles · Available immediately · Remote / Hybrid / On-site</em>
+  <em>Open to full-time roles, freelance and contract work · Hyderabad, India</em>
 </div>
