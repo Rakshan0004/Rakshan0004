@@ -20,7 +20,7 @@ I design, build and ship web and mobile products end to end, from the database a
 | [**Stillbeing**](https://commit-team.github.io/stillbeing-site/) | Screen time app that blocks distracting apps for the time you choose, coming soon to Android and iPhone | React Native (Expo), TypeScript, Supabase |
 | **LawSafe** | Legal guidance for India, in the user's own language | FastAPI, Next.js, Expo |
 | [**Dafter**](https://github.com/punk-raven/dafter) | Open source toolkit for realtime voice and video AI | Go, Python, LiveKit |
-| [**Pluto Rides**](https://plutorides.com/) | Ride app for iOS and Android, with an admin dashboard | Kotlin Multiplatform, AWS Lambda, PostgreSQL |
+| [**Pluto Rides**](https://plutorides.com/) | Office commute rides in Bengaluru, with iOS and Android apps and an admin dashboard | Kotlin Multiplatform, AWS Lambda, PostgreSQL |
 
 ## Tech stack
 
